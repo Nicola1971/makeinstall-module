@@ -1,0 +1,9 @@
+{
+  "name": "MakeInstall",
+  "type": "module",
+  "name_in_evo": "MakeInstall",
+  "category": "Manager",
+  "description": "Export tpl files from snippets, chunks, templates and modules for Evolution CMS installer",
+  "author": "Nicola1971",
+  "image": ""
+}
